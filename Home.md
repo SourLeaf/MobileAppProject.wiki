@@ -1,3 +1,7 @@
+![banner](https://cdn-02.independent.ie/life/travel/article34947145.ece/d50fb/AUTOCROP/w620/Cliffs%20of%20moher.jpg)
+
+
+
 Welcome to the wiki for G00344919- Mobile App
 The app must be run using "ionic serve" inside the projects directory on cmd
 
